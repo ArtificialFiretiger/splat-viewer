@@ -1,0 +1,6 @@
+{
+  "name": "LumenSplat — 3D Gaussian Splat Viewer",
+  "description": "Interactive 3D Gaussian Splatting viewer with cinematic camera path choreography and custom camera waypoint authoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
